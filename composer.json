@@ -13,11 +13,10 @@
         "ext-dom": "*",
         "ext-json": "*",
         "justinrainbow/json-schema": "^5.2",
-        "se7enxweb/synergy": "~7.4.28",
+        "se7enxweb/synergy": "~7.4.29",
         "se7enxweb/test-core": "^5.0.11.1"
     },
     "require-dev": {
-        "monolog/monolog": "^3.0",
         "phpstan/phpstan": "^2.0",
         "phpstan/phpstan-phpunit": "^2.0",
         "phpunit/phpunit": "^9",
