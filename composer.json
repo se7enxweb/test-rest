@@ -1,5 +1,5 @@
 {
-    "name": "ibexa/test-rest",
+    "name": "se7enxweb/test-rest",
     "description": "Internal Ibexa DXP REST testing framework",
     "license": "(GPL-2.0-only or proprietary)",
     "type": "ibexa-bundle",
@@ -9,25 +9,21 @@
     "minimum-stability": "dev",
     "prefer-stable": true,
     "require": {
-        "php": ">=8.3",
+        "php": ">=8.3 <8.8",
         "ext-dom": "*",
         "ext-json": "*",
-        "ibexa/test-core": "~5.0.x-dev",
         "justinrainbow/json-schema": "^5.2",
-        "symfony/browser-kit": "^7.4",
-        "symfony/http-foundation": "^7.4",
-        "symfony/mime": "^7.4",
-        "symfony/translation": "^7.4",
-        "symfony/validator": "^7.4"
+        "se7enxweb/synergy": "~7.4.28",
+        "se7enxweb/test-core": "^5.0.11.1"
     },
     "require-dev": {
-        "ibexa/code-style": "~2.3.1",
-        "ibexa/core": "~5.0.x-dev",
-        "ibexa/doctrine-schema": "~5.0.x-dev",
-        "ibexa/rector": "~5.0.x-dev",
         "phpstan/phpstan": "^2.0",
         "phpstan/phpstan-phpunit": "^2.0",
-        "phpunit/phpunit": "^9"
+        "phpunit/phpunit": "^9",
+        "se7enxweb/code-style": "^2.3.1.1",
+        "se7enxweb/doctrine-schema": "^5.0.11.1",
+        "se7enxweb/exponential-platform-dxp-core": "^5.1.4",
+        "se7enxweb/rector": "^5.0.11.1"
     },
     "autoload": {
         "psr-4": {
@@ -63,5 +59,8 @@
     "config": {
         "allow-plugins": false,
         "sort-packages": true
+    },
+    "replace": {
+        "ibexa/test-rest": "self.version"
     }
 }
