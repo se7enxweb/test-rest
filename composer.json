@@ -1,5 +1,5 @@
 {
-    "name": "ibexa/test-rest",
+    "name": "se7enxweb/test-rest",
     "description": "Internal Ibexa DXP REST testing framework",
     "license": "(GPL-2.0-only or proprietary)",
     "type": "ibexa-bundle",
@@ -23,11 +23,11 @@
     },
     "require-dev": {
         "ibexa/code-style": "~2.3.1",
-        "ibexa/core": "~6.0.x-dev",
-        "ibexa/doctrine-schema": "~6.0.x-dev",
         "ibexa/rector": "~6.0.x-dev",
         "phpstan/phpstan": "^2.0",
-        "phpstan/phpstan-phpunit": "^2.0"
+        "phpstan/phpstan-phpunit": "^2.0",
+        "se7enxweb/doctrine-schema": "^6.0.0.1",
+        "se7enxweb/exponential-platform-dxp-core": "^6.0.0.2"
     },
     "autoload": {
         "psr-4": {
@@ -63,5 +63,8 @@
     "config": {
         "allow-plugins": false,
         "sort-packages": true
+    },
+    "replace": {
+        "ibexa/test-rest": "self.version"
     }
 }
